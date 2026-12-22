@@ -20,7 +20,10 @@ function criarEstruturaNasPastas() {
   PASTAS_RAIZ_IDS.forEach((pastaId, indice) => {
     const idLimpo = String(pastaId).trim();
 
-    if (!idLimpo || idLimpo.startsWith("COLE_AQUI")) {
+    // Ignora IDs vazios ou o texto de exemplo ainda não substituído.
+    // Esta checagem não confirma se uma pasta válida é a pasta desejada.
+    // Confira os IDs em PASTAS_RAIZ_IDS antes de executar o script.
+    if (!idLimpo || idLimpo === "ID_DA_PASTA_DESTINO_AQUI") {
       console.warn(
         `ID ignorado na posição ${indice + 1}: valor não preenchido.`
       );
